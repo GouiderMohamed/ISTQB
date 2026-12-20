@@ -1,0 +1,19 @@
+# ---------------------------------------------------------------------------
+# Fichiers exclus de la publication GitHub
+# ---------------------------------------------------------------------------
+
+# Rapport de TP et template fourni (non publiés)
+rapport_istqb_iot.tex
+Template_Rapport_TP_Tests_Performance_ISTQB (2).docx
+
+# Artefacts de compilation CMake
+build/
+
+# Artefacts LaTeX éventuels
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk

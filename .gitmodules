@@ -1,0 +1,3 @@
+[submodule "GTexterne/googletest"]
+	path = GTexterne/googletest
+	url = https://github.com/google/googletest.git
