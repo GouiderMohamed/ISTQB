@@ -65,8 +65,11 @@ void loop() {
     if (millis() - lastSend >= 2000) { // Envoi toutes les 2 secondes
         lastSend = millis();
 
-        float temp =;
-        float hum  = 50.0;
+        // Mode de test temporaire (DEF-HW-02 : DHT11 défectueux) :
+        // float temp = 25.0;
+        // float hum  = 50.0;
+        float temp = dht.readTemperature();
+        float hum  = dht.readHumidity();
         int potRaw = analogRead(POT_PIN);
 
         if (isnan(temp) || isnan(hum)) {
